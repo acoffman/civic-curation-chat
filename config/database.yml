@@ -88,7 +88,8 @@ production:
   primary: &primary_production
     <<: *default
     database: civic_curation_chat_production
-    username: civic_curation_chat
+    host: <%= ENV.fetch("DB_HOST", "localhost") %>
+    username: postgres
     password: <%= ENV["CIVIC_CURATION_CHAT_DATABASE_PASSWORD"] %>
   cache:
     <<: *primary_production
