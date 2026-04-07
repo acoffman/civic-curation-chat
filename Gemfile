@@ -71,6 +71,6 @@ gem "ruby_llm-schema", "~> 0.3.0"
 
 gem "pdf-reader", "~> 2.15"
 
-gem "neighbor", "~> 0.6.0"
+gem "neighbor", "~> 1.0.0"
 
 gem "kramdown", "~> 2.5"
